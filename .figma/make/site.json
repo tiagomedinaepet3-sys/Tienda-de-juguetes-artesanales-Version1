@@ -1,0 +1,10 @@
+{
+  "description": "Explorá y comprá juguetes artesanales de madera y materiales naturales, con filtros por edad y categoría para encontrar opciones seguras y sustentables para cada etapa.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
