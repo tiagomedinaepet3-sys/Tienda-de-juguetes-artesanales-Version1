@@ -404,7 +404,7 @@ export default function App() {
       "",
       "¿Me confirman disponibilidad y forma de pago? ¡Gracias!",
     ].join("\n");
-    window.location.href = `https://wa.me/?text=${encodeURIComponent(message)}`;
+    window.location.href = `https://wa.me/5492302625119?text=${encodeURIComponent(message)}`;
   };
 
   return (
@@ -459,7 +459,7 @@ export default function App() {
 
       <main>
         <section className="hero" id="inicio">
-          <img src="/images/hero-playroom.png" alt="Niños jugando con juguetes de madera en un ambiente luminoso" />
+          <img src="./images/hero-playroom.png" alt="Niños jugando con juguetes de madera en un ambiente luminoso" />
           <div className="hero-overlay" />
           <div className="hero-content">
             <div className="eyebrow light"><span /> Hecho en General Pico, La Pampa</div>
@@ -487,7 +487,7 @@ export default function App() {
           <div className="age-grid">
             {ages.map((age) => (
               <button className="age-card" key={age.range} onClick={() => { setAgeFilter(age.range.replace("—", " a ").replace("0 a 12", "0 a 12")); document.querySelector("#catalogo")?.scrollIntoView({ behavior: "smooth" }); }}>
-                <img className="age-photo" src="/images/age-stages.png" style={{ objectPosition: age.position }} alt={`${age.title}: niños jugando con juguetes de madera`} />
+                <img className="age-photo" src="./images/age-stages.png" style={{ objectPosition: age.position }} alt={`${age.title}: niños jugando con juguetes de madera`} />
                 <div className="age-shade" />
                 <div>
                   <small>{age.range}</small>
@@ -560,7 +560,7 @@ export default function App() {
 
         <section className="story section" id="historia">
           <div className="story-image">
-            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1400&q=85" alt="Manos de artesano trabajando una pieza de madera" loading="lazy" />
+            <img src="./images/hero-playroom.png" alt="Manos de artesano trabajando una pieza de madera" loading="lazy" />
             <div className="story-stamp"><Icon name="sparkle" /><span>Hecho lento<br />Hecho con amor</span></div>
           </div>
           <div className="story-content">
@@ -602,7 +602,8 @@ export default function App() {
           <div className="footer-brand">
             <div className="brand"><span className="brand-mark"><span /></span><span>Nido <em>&</em> Roble</span></div>
             <p>Juguetes nobles para infancias libres. Diseñados y hechos a mano en General Pico, La Pampa, Argentina.</p>
-            <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><Icon name="instagram" /></a>
+            <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram @tytweeb"><Icon name="instagram" /></a>
+
           </div>
           <div><h4>Explorá</h4><a href="#catalogo">Todos los juguetes</a><a href="#edades">Por edades</a><a href="#catalogo">Novedades</a><a href="#catalogo">Tarjetas de regalo</a></div>
           <div><h4>Te ayudamos</h4><a href="#">Preguntas frecuentes</a><a href="#">Envíos y cambios</a><a href="#">Cuidado de juguetes</a><a href="#contacto">Contacto</a></div>
